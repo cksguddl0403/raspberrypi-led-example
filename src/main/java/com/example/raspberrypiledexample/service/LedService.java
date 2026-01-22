@@ -25,4 +25,8 @@ public class LedService {
     public void ledOff() {
         led.low();
     }
+
+    public String getStatus() {
+        return led.state().toString();
+    }
 }

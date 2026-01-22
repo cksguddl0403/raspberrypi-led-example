@@ -23,4 +23,9 @@ public class LedController {
         ledService.ledOff();
         return "LED is OFF";
     }
+
+    @GetMapping("/status")
+    public String ledStatus() {
+        return ledService.getStatus();
+    }
 }
